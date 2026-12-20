@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "万兽远征 · 第一章试玩",
+  "short_name": "万兽远征",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#102720",
+  "theme_color": "#142e28",
+  "icons": [
+    {"src":"app-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"app-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#142e28">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>万兽远征 · 第一章试玩版</title>
+<link rel="stylesheet" href="trial.css">
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+<link rel="manifest" href="app.webmanifest">
+<meta name="apple-mobile-web-app-title" content="万兽远征">
+</head>
+<body>
+<main>
+  <div id="stage">
+    <canvas id="canvas" tabindex="0" width="1920" height="1080" aria-label="万兽远征游戏画面"></canvas>
+  </div>
+  <nav aria-label="游戏工具">
+    <b>万兽远征</b>
+    <span id="offline" role="status">准备离线包</span>
+    <span hidden id="status" role="status">正在准备</span>
+    <button hidden id="manage" disabled>存档管理</button>
+    <button id="full" hidden>全屏</button>
+  </nav>
+  <p id="rotate">横过手机，画面会更大</p>
+</main>
+<section id="loading">
+  <div>
+    <span class="eyebrow">第一章　·　网页试玩版</span>
+    <h1>万兽远征</h1>
+    <progress id="bar" value="0" max="100"></progress>
+    <p id="progress" role="status">正在准备远征…</p>
+    <button id="retry" hidden>重新加载</button>
+  </div>
+</section>
+<dialog id="panel" aria-labelledby="heading">
+  <header><h2 id="heading">存档管理</h2><button id="close">返回游戏</button></header>
+  <p id="details"></p>
+  <div id="actions">
+    <button id="download" class="gold">导出存档</button>
+    <button id="select">导入存档</button>
+    <input type="file" id="file" accept=".json,application/json" hidden>
+    <button id="previous" hidden>导出替换前的存档</button>
+  </div>
+  <div id="review" hidden>
+    <p id="summary"></p>
+    <p>导入后将替换当前进度并返回营地。建议先导出当前存档。</p>
+    <button id="cancel">取消</button>
+    <button id="apply" class="gold">确认替换</button>
+  </div>
+  <p id="message" role="status"></p>
+  <footer>iPhone 在 Safari 点「分享」→「添加到主屏幕」。首次从主屏幕打开时请保持联网，看到「可离线玩」再断网。切换入口前请备份。<br>进度保存在此浏览器中。清除网站数据前请先导出 JSON 文件。iPhone 可在「文件」的下载目录中找到备份。</footer>
+</dialog>
+<script src="pwa.js"></script>
+<script src="index.js"></script>
+<script src="trial.js"></script>
+<script>Expedition.boot({"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":105447124,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4});</script>
+</body>
+</html>
+
