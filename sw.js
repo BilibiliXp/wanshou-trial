@@ -1,8 +1,8 @@
 'use strict';
-const shell = ["index.audio.worklet.js","index.audio.position.worklet.js","index.icon.png","index.apple-touch-icon.png","camp.png","app-192.png","app-512.png","app.webmanifest","index.js","trial.js","pwa.js","index.html","trial.css"];
+const shell = ["index.audio.worklet.js","index.audio.position.worklet.js","index.icon.png","index.apple-touch-icon.png","camp.png","app-192.png","app-512.png","app.webmanifest","index.js","trial.js","pwa-bae12aeabc79b06f.js","index.html","ios.html","trial.css"];
 const base = self.registration.scope;
 const prefix = 'wan-shou-trial-' + base + '-';
-const current = prefix + 'e330857fa2aacc4f';
+const current = prefix + '94aa26034d62fdb0';
 const url = name => new URL(name === 'index.html' ? './' : name, base).href;
 
 // Only the small application shell belongs to installation. The page can
